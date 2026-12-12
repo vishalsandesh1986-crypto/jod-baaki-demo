@@ -166,6 +166,20 @@ h5{margin:12px 0 6px;font-size:14px}
 .has-js .hidden-role{display:none}
 .has-js .js-ready-alert{display:none}
 .has-js .js-ready-alert.show{display:block}
+#one-home .mp{background:#fff;border-radius:12px;padding:8px 10px;margin-bottom:8px}
+.mph{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-box-align:center;-webkit-align-items:center;align-items:center;-webkit-box-pack:justify;-webkit-justify-content:space-between;justify-content:space-between}
+.mph h5{margin:2px 0 6px}
+.mv .mvb{display:inline-block;border:1.5px solid #C9CEF2;border-radius:8px;padding:2px 8px;margin-left:5px;cursor:pointer;font-size:12px;color:#3341B0;background:#fff}
+.lanes{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;margin:0 -4px}
+.lane2{-webkit-box-flex:1;-webkit-flex:1 1 170px;flex:1 1 170px;background:#F2F3F8;border-radius:10px;margin:4px;padding:6px}
+.lane2.acc{background:#FDEDEC}.lane2.rdy{background:#E7F5EE}.lane2.bil{background:#FFF5E3}.lane2.cook{background:#FFF8EC}
+.lh{font-weight:700;font-size:13px;margin:2px 2px 6px}.lh i{font-style:normal;display:inline-block;min-width:18px;text-align:center;background:#1A1D3F;color:#fff;border-radius:9px;font-size:11px;padding:1px 4px;margin-right:4px}
+.lo2{background:#fff;border:1px solid #E1E4EE;border-radius:9px;padding:6px 8px;margin-bottom:6px;font-size:13px}
+.lo2 small{color:#5A6080}
+.lor{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-box-pack:justify;-webkit-justify-content:space-between;justify-content:space-between}
+.lob{margin-top:5px}.btn.sm{font-size:12px;padding:3px 8px;margin:0 4px 3px 0}.btn.grn{background:#0B7A52;color:#fff;border-color:#0B7A52}
+.kpis .warn{background:#FDEDEC}.kpis .warn b{color:#C3312C}
+.jb{display:inline-block;margin:4px 14px 6px 0;font-size:14px}
 footer{max-width:1100px;margin:0 auto;padding:10px 14px 40px;color:#4A5070;font-size:13px}
 @media (max-width:640px){.hero h1{font-size:24px}.tab,.tab.wide,.phone{width:100%}.dev{margin-left:0;margin-right:0}.devs{margin:0}.side{border-left:0;border-top:1px solid #C9CEF2}}
 </style></head>
@@ -174,11 +188,27 @@ footer{max-width:1100px;margin:0 auto;padding:10px 14px 40px;color:#4A5070;font-
 <h1>Demo: har account kya dekhta hai</h1>
 <p>Demo Cafe Jaipur ka nakli data. Upar ke button se account chuno, ya neeche scroll karke sab dekho.</p>
 <span class="note-top">Sirf demo file hai: na internet chahiye, na kuch online hai.</span></div></header>
-<nav class="roles" aria-label="Accounts"><a href="#sab" class="on">Sab</a><a href="#owner">Owner</a><a href="#manager">Manager</a><a href="#counter">Counter</a><a href="#waiter">Waiter</a><a href="#kitchen">Kitchen</a><a href="#customer">Customer</a><a href="#labs">Silvanya Labs</a><a href="#rang">Rang</a><a href="#bill">Bill</a></nav>
+<nav class="roles" aria-label="Accounts"><a href="#sab" class="on">Sab</a><a href="#chhota">Chhota cafe</a><a href="#owner">Owner</a><a href="#manager">Manager</a><a href="#counter">Counter</a><a href="#waiter">Waiter</a><a href="#kitchen">Kitchen</a><a href="#customer">Customer</a><a href="#labs">Silvanya Labs</a><a href="#rang">Rang</a><a href="#bill">Bill</a></nav>
 <main>
 <section class="role" id="sab"><div class="rh"><h2>Ek order ka safar</h2></div><p class="sub">Har account ek hi order ka alag hissa dekhta hai.</p>
 <div class="flow"><div class="fs"><b>1</b><strong>Customer</strong><p>Table 7 pe QR scan karke order bhejta hai. Screen pe "Your order has been placed".</p></div><div class="fs"><b>2</b><strong>Kitchen</strong><p>KOT turant kitchen screen pe aata hai (counter Accept bhi kar sakta hai).</p></div><div class="fs"><b>3</b><strong>Waiter</strong><p>Kitchen "Ready" dabata hai, waiter ke phone pe alert: "Table 7 ready, le jao".</p></div><div class="fs"><b>4</b><strong>Counter</strong><p>Bill banta hai, UPI / cash / split / udhaar mein payment.</p></div><div class="fs"><b>5</b><strong>Customer</strong><p>Customer ki QR screen pe "Bill paid, thank you" poore bill ke saath.</p></div><div class="fs"><b>6</b><strong>Owner</strong><p>Sale, payment aur koi discount / cancel ho to alert, owner ke phone pe.</p></div></div>
 <p class="hint js-only">Clickable hai: Customer mein "+ Add" aur "Order bhejo", Kitchen mein pehla "Ready", Counter mein "Paid", aur Owner Settings mein rang dabake dekho.</p></section>
+
+<section class="role" id="chhota"><div class="rh"><h2>Chhota cafe: ek banda, saare kaam</h2><span class="pin">Demo PIN 6666</span></div><p class="sub">Ek hi banda owner, manager aur counter teeno. Login karte hi billing screen khulti hai: sabse upar chal rahe orders aur bill, neeche aaj ka hisaab aur owner ke button. Kaam mila-jula ke kisi ko bhi diye ja sakte hain.</p><div class="cando"><div><h4>Ye dikhta hai / kar sakte hain</h4><ul><li class="y">Sabse upar: kaun si table, kya ban raha, kya taiyaar, kiska bill baaki</li><li class="y">Wahi se Accept, Bill print, WhatsApp bill, Paisa lo</li><li class="y">Neeche aaj ki sale aur alerts</li><li class="y">Menu, Staff, Reports, Settings ek tap pe</li><li class="y">Screen ke hisse upar-neeche karna (owner)</li></ul></div><div><h4>Ye nahi dikhta / nahi kar sakte</h4><ul><li class="n">Jo kaam tick nahi kiya, uski screen aur button nahi dikhte</li></ul></div></div><div class="devs"><div class="dev tab wide"><div class="scr"><div class="tb"><svg class="jb-mark" width="22" height="22" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="15" fill="#9C1C3A"/><rect x="12" y="0" width="3" height="64" fill="#E9A93A" opacity=".9"/><path d="M38 13v20M28 23h20" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M24 43h28M24 51h28" stroke="#F4C65B" stroke-width="4" stroke-linecap="round"/></svg><b>Counter · Pooja (Owner + Counter)</b><span class="tbr"><span class="bell">2</span> Settings · Reports</span></div><div class="pad" id="one-home">
+ <div class="mp" data-mp="live"><div class="mph"><h5>Chal rahe orders · 6 · ₹3,940</h5><span class="mv"><span class="mvb" data-mv="up" title="Upar">▲</span><span class="mvb" data-mv="down" title="Neeche">▼</span></span></div>
+  <div class="lanes">
+   <div class="lane2 acc"><div class="lh"><i>1</i> Accept baaki</div><div class="lo2"><div class="lor"><b>QR · Table 7</b><b>₹420</b></div><small>2 min · customer ne QR se bheja</small><div class="lob"><span class="btn sm grn js-act" data-act="oneacc">Accept</span><span class="btn sm">Reject</span></div></div></div>
+   <div class="lane2 cook"><div class="lh"><i>2</i> Ban raha hai</div><div class="lo2"><div class="lor"><b>Table 2</b><b>₹480</b></div><small>14 min · Sonu</small></div><div class="lo2"><div class="lor"><b>Swiggy #4521</b><b>₹540</b></div><small>9 min · rider 12 min mein</small></div></div>
+   <div class="lane2 rdy"><div class="lh"><i>1</i> Taiyaar</div><div class="lo2"><div class="lor"><b>Table 5</b><b>₹706</b></div><small>22 min · Sonu</small><div class="lob"><span class="btn sm js-act" data-act="oneprint">Bill print</span><span class="btn sm js-act" data-act="onewa">WhatsApp</span><span class="btn sm grn js-act" data-act="onepay">Paisa lo</span></div></div></div>
+   <div class="lane2 bil"><div class="lh"><i>1</i> Bill / paisa baaki</div><div class="lo2"><div class="lor"><b>Table 4</b><b>₹1,260</b></div><small>Bill ban gaya · 31 min</small><div class="lob"><span class="btn sm js-act" data-act="onewa">WhatsApp</span><span class="btn sm grn js-act" data-act="onepay">Paisa lo</span></div></div></div>
+   <div class="lane2"><div class="lh"><i>1</i> Order le rahe</div><div class="lo2"><div class="lor"><b>Parcel · Amit</b><b>₹180</b></div><small>1 min · abhi item daal rahe</small></div></div>
+  </div></div>
+ <div class="mp" data-mp="tables"><div class="mph"><h5>Tables, parcel, Swiggy / Zomato</h5><span class="mv"><span class="mvb" data-mv="up" title="Upar">▲</span><span class="mvb" data-mv="down" title="Neeche">▼</span></span></div><div class="tables"><div class="tt free"><b>1</b><span>Free</span></div><div class="tt busy"><b>2</b><span>₹480</span></div><div class="tt free"><b>3</b><span>Free</span></div><div class="tt bill"><b>4</b><span>Bill ₹1,260</span></div><div class="tt busy"><b>5</b><span>₹706</span></div><div class="tt free"><b>6</b><span>Free</span></div><div class="tt qr"><b>7</b><span>QR order</span></div><div class="tt free"><b>8</b><span>Free</span></div><div class="tt busy"><b>9</b><span>₹325</span></div><div class="tt free"><b>10</b><span>Free</span></div><div class="tt free"><b>11</b><span>Free</span></div><div class="tt busy"><b>12</b><span>₹890</span></div></div></div>
+ <div class="mp" data-mp="today"><div class="mph"><h5>Aaj ka hisaab</h5><span class="mv"><span class="mvb" data-mv="up" title="Upar">▲</span><span class="mvb" data-mv="down" title="Neeche">▼</span></span></div><div class="kpis"><div><small>Aaj ki sale</small><b>₹24,860</b></div><div><small>Bill hue</small><b>41</b></div><div><small>Table pe baaki</small><b>₹3,940</b></div><div class="warn"><small>Zaroori alert</small><b>2</b></div></div></div>
+ <div class="mp" data-mp="manage"><div class="mph"><h5>Owner / manager ke button</h5><span class="mv"><span class="mvb" data-mv="up" title="Upar">▲</span><span class="mvb" data-mv="down" title="Neeche">▼</span></span></div><div class="btns"><span class="btn">Menu</span><span class="btn">Staff</span><span class="btn">Reports</span><span class="btn">Settings</span><span class="btn">Kitchen screen</span></div></div>
+</div><p class="hint js-only" style="margin:0 12px 10px">▲ ▼ dabake hisse upar-neeche karke dekho. Asli app mein ye "Screen ka kram badlo" se hota hai aur poore outlet pe lagta hai.</p></div><div class="cap">Ek hi screen: Pooja = Owner + Manager + Counter</div></div><div class="dev tab "><div class="scr"><div class="tb"><svg class="jb-mark" width="22" height="22" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="15" fill="#9C1C3A"/><rect x="12" y="0" width="3" height="64" fill="#E9A93A" opacity=".9"/><path d="M38 13v20M28 23h20" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M24 43h28M24 51h28" stroke="#F4C65B" stroke-width="4" stroke-linecap="round"/></svg><b>Staff · naya banda</b><span class="tbr"></span></div><div class="pad"><div class="frm"><label>Naam<i>Pooja</i></label><label>PIN<i>● ● ● ●</i></label></div>
+ <div class="card"><h5>Kaam (jo-jo karta hai, sab tick karo)</h5><label class="jb"><input type="checkbox" checked> Owner (malik)</label><label class="jb"><input type="checkbox" checked> Manager</label><label class="jb"><input type="checkbox" checked> Cashier (billing counter)</label><label class="jb"><input type="checkbox"> Waiter / captain</label><label class="jb"><input type="checkbox"> Kitchen</label></div>
+ <div class="card"><h5>Aise combination bana sakte ho</h5><div class="li"><span><b>Teeno ek</b></span><span>Owner + Manager + Counter: ek screen, upar orders aur bill</span></div><div class="li"><span><b>Owner + Manager</b></span><span>Counter alag banda chalata hai</span></div><div class="li"><span><b>Owner + Counter</b></span><span>Manager hai hi nahi</span></div><div class="li"><span><b>Sab alag</b></span><span>Har kaam ka alag banda, alag PIN</span></div><div class="li"><span><b>Waiter + Kitchen</b></span><span>Chhoti dukaan: jo banata hai wahi serve karta hai</span></div></div></div></div><div class="cap">Settings &gt; Staff: ek bande ko kai kaam</div></div></div></section>
 
 <section class="role" id="owner"><div class="rh"><h2>Owner (malik)</h2><span class="pin">Demo PIN 1111</span></div><p class="sub">Sab kuch dikhta hai: sale, alerts, saare outlets aur poori Settings.</p><div class="cando"><div><h4>Ye dikhta hai / kar sakte hain</h4><ul><li class="y">Aaj / hafte / mahine ki sale, payment, top items</li><li class="y">Discount, cancel, udhaar, cash kam-zyada ke alerts</li><li class="y">Saare outlets ek jagah</li><li class="y">Restaurant, GST, bill, rang, features on/off, counters, Swiggy / Zomato</li><li class="y">Paid bill void karna</li></ul></div><div><h4>Ye nahi dikhta / nahi kar sakte</h4><ul><li class="n">Pack aur plan badalna (ye Silvanya Labs karta hai)</li></ul></div></div><div class="devs"><div class="dev tab wide"><div class="scr"><div class="tb"><svg class="jb-mark" width="22" height="22" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="15" fill="#9C1C3A"/><rect x="12" y="0" width="3" height="64" fill="#E9A93A" opacity=".9"/><path d="M38 13v20M28 23h20" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M24 43h28M24 51h28" stroke="#F4C65B" stroke-width="4" stroke-linecap="round"/></svg><b>Demo Cafe Jaipur</b><span class="tbr">Pro · Lifetime</span></div>
 <div class="pad">
@@ -400,6 +430,15 @@ footer{max-width:1100px;margin:0 auto;padding:10px 14px 40px;color:#4A5070;font-
       try { window.Theme.apply(b.getAttribute('data-theme')); } catch (e) {}
     };
   });
+  all('[data-mv]').forEach(function (b) {
+    b.onclick = function () {
+      var part = b.parentNode; while (part && !/(^| )mp( |$)/.test(part.className)) { part = part.parentNode; }
+      if (!part) { return; }
+      var box = part.parentNode;
+      if (b.getAttribute('data-mv') === 'up' && part.previousElementSibling) { box.insertBefore(part, part.previousElementSibling); }
+      if (b.getAttribute('data-mv') === 'down' && part.nextElementSibling) { box.insertBefore(part.nextElementSibling, part); }
+    };
+  });
   var cnt = 3, sum = 330;
   all('.js-add').forEach(function (b) {
     b.onclick = function () {
@@ -419,6 +458,10 @@ footer{max-width:1100px;margin:0 auto;padding:10px 14px 40px;color:#4A5070;font-
         all('.js-ready-step').forEach(function (x) { x.className = 'on'; });
         alert('Waiter Sonu ke phone pe alert gaya: "Table 5 ready, le jao". "Waiter" button dabake dekho.');
       }
+      if (a === 'oneacc') { b.textContent = 'Accepted ✓'; alert('QR order kitchen screen pe chala gaya. Card "Ban raha hai" mein chala jayega.'); }
+      if (a === 'oneprint') { alert('Bill printer pe chhap gaya (80mm ya A4, jo Settings mein chuna).'); }
+      if (a === 'onewa') { alert('Customer ke WhatsApp pe bill chala gaya.'); }
+      if (a === 'onepay') { alert('Yahin se payment screen khulti hai: UPI QR, cash, card, split ya udhaar. Paid hote hi order "Aaj ke bill" mein chala jata hai.'); }
       if (a === 'paid') { b.textContent = 'Paid \u2713'; var m = d.getElementById('paid-msg'); if (m) { m.className = 'flash ok show'; } }
     };
   });
